@@ -1,0 +1,32 @@
+# Security
+.env
+
+# Python Virtual Environment
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS Files
+.DS_Store
+._*
+
+# Streamlit config
+.streamlit/
+
+# IDEs and Editors
+.vscode/
+.idea/
+
+# Local Data and Logs
+*.csv
+*.xlsx
+*.log
+*.db
+
+# Testing and Packaging
+*.egg-info/
+.pytest_cache/
